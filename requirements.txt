@@ -1,0 +1,6 @@
+langchain==1.5.2
+langchain-google-genai==4.5.3
+python-dotenv==1.2.4
+pypdf==7.2.0
+docx2txt==0.9
+livekit-agents[google]==1.9.1
